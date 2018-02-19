@@ -27,10 +27,10 @@ commonly used slang with sentiment value (e.g., Nah, meh and giggly).
 
 For the food tweet dataset, we are taking compound value less than 0 to negative sentiment and 0 and greater than 0 as positive sentiment 
 
-Word2Vec:
+# Word2Vec:
 Word2vec is a particularly computationally-efficient predictive model for learning word embeddings from raw text. It is applied in order to find more food words in order to increase the lexicon.
 
-LDA:
+# LDA:
 Lda is also applied to find out the topics
 
 ![](https://github.com/SidrahJunaid/Research-Work/blob/master/LDAVis.PNG)
